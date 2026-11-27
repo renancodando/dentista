@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR" class="sem-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RNCWEB · Odontologia Contemporânea</title>
+  <meta name="description" content="RNCWEB Odontologia Contemporânea: ortodontia, implantes, clareamento e lentes de contato dental com precisão, tecnologia e elegância.">
+  <meta name="theme-color" content="#163a32">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.replace('sem-js','com-js')</script>
+</head>
+<body>
+<!-- RNCWEB -->
+<svg width="0" height="0" class="oculto" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d9a4"/><stop offset=".45" stop-color="#b8873f"/><stop offset=".7" stop-color="#f6e3b8"/><stop offset="1" stop-color="#9a6a2c"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01" stroke-width="2.2"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.6v6.8l5.6-3.4z" fill="currentColor"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-dente" viewBox="0 0 24 24"><path d="M12 4.5c-1.2-1-3-1.6-4.6-1.2C4.9 3.9 4 6.4 4.6 9c.4 1.8 1 3.3 1.3 5.2.3 2 .6 4.6 1.6 5.9.9 1.1 1.9.3 2.2-.9.4-1.6.6-3.6 2.3-3.6s1.9 2 2.3 3.6c.3 1.2 1.3 2 2.2.9 1-1.3 1.3-3.9 1.6-5.9.3-1.9.9-3.4 1.3-5.2.6-2.6-.3-5.1-2.8-5.7-1.6-.4-3.4.2-4.6 1.2z"/></symbol>
+  <symbol id="i-aparelho" viewBox="0 0 48 48"><path d="M5 17c8-5 30-5 38 0v7c-8 7-30 7-38 0z"/><path d="M5 22.5c8 4 30 4 38 0"/><rect x="11" y="18" width="6" height="6" rx="1.2"/><rect x="21" y="17.5" width="6" height="6" rx="1.2"/><rect x="31" y="18" width="6" height="6" rx="1.2"/></symbol>
+  <symbol id="i-implante" viewBox="0 0 48 48"><path d="M14 9c0-4 20-4 20 0v5c0 3-20 3-20 0z"/><path d="M17 17h14l-1.5 4h-11zM18 24.5h12M19 28.5h10M20 32.5h8M21 36.5h6M22.5 40.5L24 44l1.5-3.5"/></symbol>
+  <symbol id="i-clareamento" viewBox="0 0 48 48"><path d="M22 10c-2.2-1.8-5.4-2.9-8.3-2.2-4.5 1.1-6.1 5.6-5 10.3.7 3.2 1.8 6 2.3 9.4.6 3.6 1.1 8.3 2.9 10.6 1.6 2 3.4.5 4-1.6.7-2.9 1.1-6.5 4.1-6.5s3.4 3.6 4.1 6.5c.5 2.2 2.3 3.6 4 1.6 1.8-2.3 2.3-7 2.9-10.6.5-3.4 1.6-6.2 2.3-9.4"/><path d="M38 4v8M34 8h8M41 15v4M39 17h4"/></symbol>
+  <symbol id="i-lentes" viewBox="0 0 48 48"><path d="M5 14c0-3 7-3 7 0v14c0 3-7 3-7 0zM14 12c0-3.4 9-3.4 9 0v17c0 3.4-9 3.4-9 0zM25 12c0-3.4 9-3.4 9 0v17c0 3.4-9 3.4-9 0zM36 14c0-3 7-3 7 0v14c0 3-7 3-7 0z"/></symbol>
+  <symbol id="i-diamante" viewBox="0 0 48 48"><path d="M13 9h22l9 11-20 21L4 20z"/><path d="M4 20h40M19 9l-4 11 9 21 9-21-4-11"/></symbol>
+  <symbol id="i-lotus" viewBox="0 0 48 48"><path d="M24 10c5 5 6 13 0 24-6-11-5-19 0-24z"/><path d="M24 34c-6-1-12-6-13-15 6 0 10 3 12 7M24 34c6-1 12-6 13-15-6 0-10 3-12 7"/><path d="M24 34c-8 1-16-2-20-8 4-1 8-1 11 1M24 34c8 1 16-2 20-8-4-1-8-1-11 1"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 10-7 17-16 22C15 39 8 32 8 22V10z"/><path d="M17 23.5l5 5 9-10"/></symbol>
+  <symbol id="i-planejamento" viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="32" rx="4"/><path d="M6 18h36M15 5v8M33 5v8"/><path d="M15 25h.1M24 25h.1M33 25h.1M15 33h.1M24 33h.1" stroke-width="3.4"/></symbol>
+  <symbol id="i-infinito" viewBox="0 0 48 48"><path d="M24 24c-4-5-7-7-10-7a7 7 0 0 0 0 14c3 0 6-2 10-7s7-7 10-7a7 7 0 0 1 0 14c-3 0-6-2-10-7z"/></symbol>
+  <symbol id="i-usuario" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.3c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.9.6-2.2.6-3.4 0a9.4 9.4 0 0 1-4.5-4.5c-.6-1.2-.6-2.5.1-3.4z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-aspas" viewBox="0 0 32 24"><path fill="currentColor" stroke="none" d="M0 24V13.6C0 5.8 4.4 1.2 11.2 0l1.4 3.4C8.8 4.6 7 7.2 6.8 10.6H12V24zm18.4 0V13.6C18.4 5.8 22.8 1.2 29.6 0L31 3.4c-3.8 1.2-5.6 3.8-5.8 7.2h5.2V24z"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01" stroke-width="2.4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<div class="carregador" aria-hidden="true">
+  <div class="carregador__marca">
+    <span class="carregador__nome">RNC<span class="marca__c">W</span>EB</span>
+    <span class="carregador__linha"><i></i></span>
+    <span class="carregador__sub">Odontologia contemporânea</span>
+  </div>
+</div>
+
+<div class="progresso-rolagem" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__ponto"></span><span class="cursor__anel"></span></div>
+
+<header class="topo">
+  <div class="topo__interno container">
+    <a class="marca" href="#inicio" aria-label="RNCWEB Odontologia Contemporânea, voltar ao início">
+      <span class="marca__nome">RNC<span class="marca__c">W</span>EB</span>
+      <span class="marca__sub">Odontologia contemporânea</span>
+    </a>
+
+    <nav class="navegacao" aria-label="Principal">
+      <ul class="navegacao__lista">
+        <li><a class="navegacao__link ativo" href="#inicio">Início</a></li>
+        <li class="navegacao__suspenso">
+          <a class="navegacao__link" href="#tratamentos" aria-haspopup="true">Tratamentos <svg class="ico ico--p"><use href="#i-chevron"/></svg></a>
+          <ul class="suspenso">
+            <li><a href="#tratamentos"><svg class="ico"><use href="#i-aparelho"/></svg>Ortodontia</a></li>
+            <li><a href="#tratamentos"><svg class="ico"><use href="#i-implante"/></svg>Implantes</a></li>
+            <li><a href="#tratamentos"><svg class="ico"><use href="#i-clareamento"/></svg>Clareamento</a></li>
+            <li><a href="#tratamentos"><svg class="ico"><use href="#i-lentes"/></svg>Lentes de contato</a></li>
+          </ul>
+        </li>
+        <li><a class="navegacao__link" href="#clinica">A Clínica</a></li>
+        <li><a class="navegacao__link" href="#equipe">Equipe</a></li>
+        <li><a class="navegacao__link" href="#depoimentos">Depoimentos</a></li>
+        <li><a class="navegacao__link" href="#contato">Contato</a></li>
+      </ul>
+      <span class="navegacao__indicador" aria-hidden="true"></span>
+    </nav>
+
+    <a class="botao botao--escuro topo__cta" href="#contato" data-magnetico>
+      <svg class="ico"><use href="#i-calendario"/></svg><span>Agendar avaliação</span><svg class="ico botao__seta"><use href="#i-seta"/></svg>
+    </a>
+
+    <button class="hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-movel">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu-movel" id="menu-movel" aria-hidden="true">
+  <nav aria-label="Menu móvel">
+    <ul>
+      <li><a href="#inicio"><small>01</small>Início</a></li>
+      <li><a href="#tratamentos"><small>02</small>Tratamentos</a></li>
+      <li><a href="#clinica"><small>03</small>A Clínica</a></li>
+      <li><a href="#equipe"><small>04</small>Equipe</a></li>
+      <li><a href="#depoimentos"><small>05</small>Depoimentos</a></li>
+      <li><a href="#contato"><small>06</small>Contato</a></li>
+    </ul>
+  </nav>
+  <a class="botao botao--ouro" href="#contato"><svg class="ico"><use href="#i-calendario"/></svg><span>Agendar avaliação</span></a>
+  <p class="menu-movel__rodape">Av. Paulista, 1000 · São Paulo · (11) 99999-9999</p>
+</div>
+
+<main>
+  <section class="heroi" id="inicio">
+    <canvas class="heroi__particulas" aria-hidden="true"></canvas>
+    <div class="heroi__mancha" aria-hidden="true"></div>
+    <svg class="folha folha--a" viewBox="0 0 120 260" aria-hidden="true"><path d="M60 0C110 60 120 170 60 260 0 170 10 60 60 0z"/><path class="folha__nervura" d="M60 10v245"/></svg>
+    <svg class="folha folha--b" viewBox="0 0 120 260" aria-hidden="true"><path d="M60 0C110 60 120 170 60 260 0 170 10 60 60 0z"/><path class="folha__nervura" d="M60 10v245"/></svg>
+    <svg class="folha folha--dourada folha--c" viewBox="0 0 120 260" aria-hidden="true"><path d="M60 0C110 60 120 170 60 260 0 170 10 60 60 0z"/></svg>
+
+    <div class="heroi__grade container">
+      <div class="heroi__texto">
+        <p class="sobretitulo" data-revelar><span>Odontologia de alto padrão</span></p>
+        <h1 class="heroi__titulo" data-dividir>Sorrisos com precisão e elegância</h1>
+        <p class="heroi__descricao" data-revelar style="--atraso:.5s">Tratamentos odontológicos modernos, personalizados e com excelência em cada detalhe. Saúde, estética e bem-estar em perfeita harmonia.</p>
+        <div class="heroi__acoes" data-revelar style="--atraso:.65s">
+          <a class="botao botao--escuro" href="#contato" data-magnetico><svg class="ico"><use href="#i-calendario"/></svg><span>Agendar avaliação</span><svg class="ico botao__seta"><use href="#i-seta"/></svg></a>
+          <a class="botao botao--contorno" href="#clinica" data-magnetico><svg class="ico"><use href="#i-play"/></svg><span>Conheça a RNCWEB</span></a>
+        </div>
+      </div>
+
+      <div class="visual" aria-hidden="true">
+        <div class="visual__camada" data-profundidade="10">
+          <svg class="visual__anel" viewBox="0 0 400 400">
+            <circle cx="200" cy="200" r="196" fill="none" stroke="url(#g-ouro)" stroke-width="1.6" opacity=".75"/>
+            <circle class="visual__anel-luz" cx="200" cy="200" r="196" fill="none" stroke="#fff6dd" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="12 88"/>
+          </svg>
+        </div>
+        <div class="visual__brilho"></div>
+        <div class="visual__camada" data-profundidade="6">
+          <div class="pedestal"><span class="pedestal__base"></span><span class="pedestal__topo"></span><span class="pedestal__sombra"></span></div>
+        </div>
+        <div class="visual__camada" data-profundidade="22">
+          <div class="visual__dente">
+            <svg viewBox="3.2 2.4 17.6 19">
+              <defs>
+                <linearGradient id="g-vidro" x1="0" y1="0" x2=".8" y2="1">
+                  <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+                  <stop offset=".35" stop-color="#f6e7d6" stop-opacity=".55"/>
+                  <stop offset=".7" stop-color="#e9d2b8" stop-opacity=".35"/>
+                  <stop offset="1" stop-color="#fff" stop-opacity=".75"/>
+                </linearGradient>
+                <radialGradient id="g-nucleo" cx=".5" cy=".38" r=".55">
+                  <stop offset="0" stop-color="#fff8ec" stop-opacity=".95"/>
+                  <stop offset=".6" stop-color="#f1d9b5" stop-opacity=".25"/>
+                  <stop offset="1" stop-color="#f1d9b5" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="g-aro" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff3d6"/><stop offset=".5" stop-color="#c99a52"/><stop offset="1" stop-color="#fff0cc"/>
+                </linearGradient>
+              </defs>
+              <path class="dente__corpo" d="M12 4.5c-1.2-1-3-1.6-4.6-1.2C4.9 3.9 4 6.4 4.6 9c.4 1.8 1 3.3 1.3 5.2.3 2 .6 4.6 1.6 5.9.9 1.1 1.9.3 2.2-.9.4-1.6.6-3.6 2.3-3.6s1.9 2 2.3 3.6c.3 1.2 1.3 2 2.2.9 1-1.3 1.3-3.9 1.6-5.9.3-1.9.9-3.4 1.3-5.2.6-2.6-.3-5.1-2.8-5.7-1.6-.4-3.4.2-4.6 1.2z" fill="url(#g-vidro)" stroke="url(#g-aro)" stroke-width=".16"/>
+              <path d="M12 4.5c-1.2-1-3-1.6-4.6-1.2C4.9 3.9 4 6.4 4.6 9c.4 1.8 1 3.3 1.3 5.2.3 2 .6 4.6 1.6 5.9.9 1.1 1.9.3 2.2-.9.4-1.6.6-3.6 2.3-3.6s1.9 2 2.3 3.6c.3 1.2 1.3 2 2.2.9 1-1.3 1.3-3.9 1.6-5.9.3-1.9.9-3.4 1.3-5.2.6-2.6-.3-5.1-2.8-5.7-1.6-.4-3.4.2-4.6 1.2z" fill="url(#g-nucleo)"/>
+              <path d="M6.4 5.6c-1 .9-1.2 2.4-.8 3.8" fill="none" stroke="#fff" stroke-width=".38" stroke-linecap="round" opacity=".95"/>
+              <path d="M8.2 16.2c.2 1.3.4 2.4.8 3.2" fill="none" stroke="#fff" stroke-width=".22" stroke-linecap="round" opacity=".7"/>
+              <path d="M17.9 6.4c.5.9.5 2 .2 3" fill="none" stroke="#fff" stroke-width=".22" stroke-linecap="round" opacity=".6"/>
+              <path class="dente__reflexo" d="M9 3.6c1.1.2 2.1.7 3 1.4" fill="none" stroke="#fff" stroke-width=".3" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="visual__camada" data-profundidade="34">
+          <svg class="visual__fita" viewBox="0 0 600 500">
+            <defs>
+              <linearGradient id="g-fita" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#c79c5c" stop-opacity="0"/>
+                <stop offset=".25" stop-color="#e8c98d" stop-opacity=".85"/>
+                <stop offset=".55" stop-color="#fff4dc"/>
+                <stop offset=".8" stop-color="#d4a865" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#b8873f" stop-opacity=".2"/>
+              </linearGradient>
+            </defs>
+            <path class="visual__fita-corpo" d="M70 360C170 270 300 205 450 200c55-2 100-20 135-55-30 45-85 72-150 82-130 20-250 70-365 133z" fill="url(#g-fita)"/>
+            <path class="visual__fita-luz" d="M80 352C190 262 320 212 455 207c50-2 95-22 128-58" fill="none" stroke="#fffaf0" stroke-width="2.2" stroke-linecap="round" pathLength="100"/>
+          </svg>
+        </div>
+        <span class="faisca faisca--1"></span><span class="faisca faisca--2"></span><span class="faisca faisca--3"></span>
+      </div>
+
+      <ul class="heroi__pilares" aria-label="Nossos pilares">
+        <li data-revelar style="--atraso:.8s">Saúde</li>
+        <li data-revelar style="--atraso:.9s">Estética</li>
+        <li data-revelar style="--atraso:1s">Funcionalidade</li>
+        <li data-revelar style="--atraso:1.1s">Confiança</li>
+      </ul>
+    </div>
+
+    <a class="heroi__rolar" href="#tratamentos" aria-label="Rolar para tratamentos"><span></span></a>
+  </section>
+
+  <section class="tratamentos" id="tratamentos">
+    <div class="container tratamentos__grade">
+      <header class="cabecalho-secao" data-revelar>
+        <p class="sobretitulo"><span>Tratamentos</span></p>
+        <h2 class="titulo-secao">Soluções completas para o seu sorriso</h2>
+      </header>
+
+      <div class="cartoes">
+        <article class="cartao" data-revelar data-inclinar style="--atraso:.05s">
+          <svg class="cartao__icone"><use href="#i-aparelho"/></svg>
+          <h3>Ortodontia</h3>
+          <p>Alinhamento dental com tecnologia, conforto e resultados previsíveis.</p>
+          <a class="cartao__seta" href="#contato" aria-label="Agendar ortodontia" data-tratamento="Ortodontia"><svg class="ico"><use href="#i-seta"/></svg></a>
+        </article>
+        <article class="cartao" data-revelar data-inclinar style="--atraso:.15s">
+          <svg class="cartao__icone"><use href="#i-implante"/></svg>
+          <h3>Implantes</h3>
+          <p>Reabilitação com estética, segurança e longa durabilidade.</p>
+          <a class="cartao__seta" href="#contato" aria-label="Agendar implantes" data-tratamento="Implantes"><svg class="ico"><use href="#i-seta"/></svg></a>
+        </article>
+        <article class="cartao" data-revelar data-inclinar style="--atraso:.25s">
+          <svg class="cartao__icone"><use href="#i-clareamento"/></svg>
+          <h3>Clareamento</h3>
+          <p>Um sorriso mais claro, saudável e harmonioso, com técnicas seguras.</p>
+          <a class="cartao__seta" href="#contato" aria-label="Agendar clareamento" data-tratamento="Clareamento"><svg class="ico"><use href="#i-seta"/></svg></a>
+        </article>
+        <article class="cartao" data-revelar data-inclinar style="--atraso:.35s">
+          <svg class="cartao__icone"><use href="#i-lentes"/></svg>
+          <h3>Lentes de contato dental</h3>
+          <p>Estética de alto nível com naturalidade e mínimo desgaste.</p>
+          <a class="cartao__seta" href="#contato" aria-label="Agendar lentes de contato dental" data-tratamento="Lentes de contato dental"><svg class="ico"><use href="#i-seta"/></svg></a>
+        </article>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="faixa" data-revelar>
+        <ul class="faixa__trilho">
+          <li><svg class="ico-g"><use href="#i-diamante"/></svg><span>Tecnologia de ponta</span></li>
+          <li><svg class="ico-g"><use href="#i-lotus"/></svg><span>Atendimento personalizado</span></li>
+          <li><svg class="ico-g"><use href="#i-escudo"/></svg><span>Segurança e biossegurança</span></li>
+          <li><svg class="ico-g"><use href="#i-planejamento"/></svg><span>Planejamento individualizado</span></li>
+          <li><svg class="ico-g"><use href="#i-infinito"/></svg><span>Resultados naturais e duradouros</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="clinica" id="clinica">
+    <div class="container clinica__grade">
+      <div class="clinica__texto">
+        <p class="sobretitulo" data-revelar><span>A Clínica</span></p>
+        <h2 class="titulo-secao" data-revelar>Cada detalhe pensado para o seu <em>conforto</em></h2>
+        <p data-revelar>Unimos planejamento digital, materiais de última geração e um atendimento sem pressa. Do primeiro contato ao acompanhamento, você sabe exatamente o que vai acontecer — e por quê.</p>
+        <ul class="clinica__lista" data-revelar>
+          <li><svg class="ico"><use href="#i-check"/></svg>Escaneamento intraoral 3D, sem moldagem</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Simulação do sorriso antes de começar</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Sedação consciente para pacientes ansiosos</li>
+        </ul>
+      </div>
+
+      <ol class="jornada">
+        <li class="jornada__passo" data-revelar style="--atraso:.05s"><span class="jornada__num">01</span><div><h3>Avaliação</h3><p>Conversa franca, exame clínico completo e escuta dos seus objetivos.</p></div></li>
+        <li class="jornada__passo" data-revelar style="--atraso:.15s"><span class="jornada__num">02</span><div><h3>Planejamento digital</h3><p>Fotos, tomografia e mock-up para você ver o resultado antes.</p></div></li>
+        <li class="jornada__passo" data-revelar style="--atraso:.25s"><span class="jornada__num">03</span><div><h3>Tratamento</h3><p>Sessões objetivas, com conforto e protocolos de biossegurança.</p></div></li>
+        <li class="jornada__passo" data-revelar style="--atraso:.35s"><span class="jornada__num">04</span><div><h3>Acompanhamento</h3><p>Revisões programadas para manter o sorriso impecável por anos.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="equipe" id="equipe">
+    <div class="container">
+      <header class="cabecalho-secao cabecalho-secao--centro" data-revelar>
+        <p class="sobretitulo sobretitulo--centro"><span>Equipe</span></p>
+        <h2 class="titulo-secao">Especialistas que tratam pessoas, não só dentes</h2>
+      </header>
+      <div class="equipe__grade">
+        <article class="membro" data-revelar data-inclinar style="--atraso:.05s">
+          <div class="membro__retrato"><span>RN</span></div>
+          <h3>Dr. Renan Nogueira</h3><p class="membro__cargo">Implantodontia &amp; Reabilitação</p><p class="membro__cro">CRO-SP 000.001</p>
+        </article>
+        <article class="membro" data-revelar data-inclinar style="--atraso:.15s">
+          <div class="membro__retrato"><span>CA</span></div>
+          <h3>Dra. Clara Amaral</h3><p class="membro__cargo">Ortodontia &amp; Alinhadores</p><p class="membro__cro">CRO-SP 000.002</p>
+        </article>
+        <article class="membro" data-revelar data-inclinar style="--atraso:.25s">
+          <div class="membro__retrato"><span>WB</span></div>
+          <h3>Dr. Wagner Borges</h3><p class="membro__cargo">Estética &amp; Lentes de contato</p><p class="membro__cro">CRO-SP 000.003</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="encerramento" id="depoimentos">
+    <div class="container encerramento__grade">
+      <div class="encerramento__esquerda">
+        <div class="numeros">
+          <h2 class="numeros__titulo" data-revelar>Nossos números</h2>
+          <div class="numeros__item" data-revelar style="--atraso:.1s"><strong data-contar="3000" data-prefixo="+" data-milhar>+0</strong><span>Sorrisos transformados</span></div>
+          <div class="numeros__item" data-revelar style="--atraso:.2s"><strong data-contar="10" data-prefixo="+">+0</strong><span>Anos de excelência</span></div>
+          <div class="numeros__item" data-revelar style="--atraso:.3s"><strong data-contar="98" data-sufixo="%">0%</strong><span>De satisfação dos pacientes</span></div>
+        </div>
+
+        <div class="depoimentos">
+          <div class="depoimentos__cabeca" data-revelar>
+            <h2 class="titulo-secao titulo-secao--p">O que dizem nossos pacientes</h2>
+            <div class="depoimentos__controles">
+              <button class="botao-circulo" type="button" data-carrossel="anterior" aria-label="Depoimento anterior"><svg class="ico" style="transform:scaleX(-1)"><use href="#i-seta"/></svg></button>
+              <button class="botao-circulo" type="button" data-carrossel="proximo" aria-label="Próximo depoimento"><svg class="ico"><use href="#i-seta"/></svg></button>
+            </div>
+          </div>
+          <div class="carrossel" data-revelar style="--atraso:.15s" tabindex="0" aria-label="Depoimentos de pacientes">
+            <figure class="depoimento"><svg class="depoimento__aspas"><use href="#i-aspas"/></svg><blockquote>“Atendimento impecável, equipe atenciosa e um resultado que superou minhas expectativas. Meu sorriso nunca esteve tão bonito!”</blockquote><figcaption><b>Camila R.</b><span class="estrelas" aria-label="5 estrelas"><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg></span></figcaption></figure>
+            <figure class="depoimento"><svg class="depoimento__aspas"><use href="#i-aspas"/></svg><blockquote>“Profissionais extremamente competentes, estrutura moderna e um cuidado em cada detalhe. Recomendo de olhos fechados!”</blockquote><figcaption><b>Rafael M.</b><span class="estrelas" aria-label="5 estrelas"><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg></span></figcaption></figure>
+            <figure class="depoimento"><svg class="depoimento__aspas"><use href="#i-aspas"/></svg><blockquote>“Tinha pavor de dentista. Hoje vou às consultas tranquila — o planejamento digital me deu segurança total.”</blockquote><figcaption><b>Juliana T.</b><span class="estrelas" aria-label="5 estrelas"><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg></span></figcaption></figure>
+            <figure class="depoimento"><svg class="depoimento__aspas"><use href="#i-aspas"/></svg><blockquote>“Fiz implantes e lentes. Ficou tão natural que ninguém percebe, só elogiam. Valeu cada centavo.”</blockquote><figcaption><b>Marcos V.</b><span class="estrelas" aria-label="5 estrelas"><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg><svg><use href="#i-estrela"/></svg></span></figcaption></figure>
+          </div>
+          <div class="carrossel__pontos" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="agenda" id="contato" data-revelar>
+        <div class="agenda__painel">
+          <h2 class="agenda__titulo"><svg class="ico-g"><use href="#i-planejamento"/></svg>Agende sua avaliação</h2>
+          <p class="agenda__texto">Dê o primeiro passo para um sorriso mais saudável, funcional e elegante.</p>
+          <form class="formulario" novalidate>
+            <label class="campo">
+              <svg class="ico"><use href="#i-usuario"/></svg>
+              <input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required minlength="3">
+              <span class="campo__erro">Informe seu nome completo</span>
+            </label>
+            <label class="campo">
+              <svg class="ico"><use href="#i-whatsapp"/></svg>
+              <input type="tel" name="whatsapp" placeholder="WhatsApp (com DDD)" autocomplete="tel" inputmode="numeric" required>
+              <span class="campo__erro">Número inválido</span>
+            </label>
+            <label class="campo campo--selecao">
+              <svg class="ico"><use href="#i-dente"/></svg>
+              <select name="tratamento" required>
+                <option value="" disabled selected>Tratamento de interesse</option>
+                <option>Ortodontia</option>
+                <option>Implantes</option>
+                <option>Clareamento</option>
+                <option>Lentes de contato dental</option>
+                <option>Ainda não sei</option>
+              </select>
+              <svg class="ico campo__chevron"><use href="#i-chevron"/></svg>
+              <span class="campo__erro">Escolha uma opção</span>
+            </label>
+            <button class="botao botao--ouro botao--largo" type="submit"><span>Agendar avaliação</span><svg class="ico botao__seta"><use href="#i-seta"/></svg></button>
+            <p class="formulario__aviso" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape__grade">
+    <div>
+      <a class="marca marca--clara" href="#inicio"><span class="marca__nome">RNC<span class="marca__c">W</span>EB</span><span class="marca__sub">Odontologia contemporânea</span></a>
+      <p class="rodape__frase">Precisão técnica, olhar estético e um cuidado que você sente desde a recepção.</p>
+    </div>
+    <ul class="rodape__info">
+      <li><svg class="ico"><use href="#i-mapa"/></svg>Av. Paulista, 1000 — Bela Vista, São Paulo/SP</li>
+      <li><svg class="ico"><use href="#i-relogio"/></svg>Seg a sex 8h–20h · Sáb 8h–13h</li>
+      <li><svg class="ico"><use href="#i-telefone"/></svg><a href="tel:+5511999999999">(11) 99999-9999</a></li>
+    </ul>
+    <div class="rodape__social">
+      <a class="botao-circulo botao-circulo--claro" href="#" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
+      <a class="botao-circulo botao-circulo--claro" href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-whatsapp"/></svg></a>
+    </div>
+  </div>
+  <div class="container rodape__base">
+    <span>© <span data-ano>2026</span> RNCWEB Odontologia Contemporânea. Todos os direitos reservados.</span>
+    <span>Responsável técnico: Dr. Renan Nogueira · CRO-SP 000.001</span>
+  </div>
+</footer>
+
+<a class="whats-flutuante" href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp"><svg class="ico"><use href="#i-whatsapp"/></svg></a>
+
+<script src="js/principal.js" defer></script>
+</body>
+</html>
